@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的个人网站</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box; font-family: "微软雅黑";}
+        /* 全局样式 */
+        body {background-color: #f5f5f5;}
+        .container {width: 1200px; margin: 0 auto; background: #fff; box-shadow: 0 0 10px #ddd;}
+        /* 头部LOGO+横幅区 */
+        .header {display: flex; height: 100px; border-bottom: 2px solid #409eff;}
+        .logo {width: 200px; height: 100px; line-height: 100px; text-align: center; font-size: 24px; font-weight: bold; color: #409eff;}
+        .banner {flex: 1; height: 100px; line-height: 100px; text-align: center; font-size: 32px; color: #333; background: #e8f4ff;}
+        /* 滚动字幕区 */
+        .marquee {height: 50px; line-height: 50px; background: #f0f9ff; color: #666; font-size: 16px; padding: 0 20px;}
+        /* 内容区（3列布局） */
+        .content {display: flex; min-height: 400px; padding: 20px; gap: 20px;}
+        /* 左侧导航按钮区（至少5个） */
+        .nav {width: 200px; border-right: 1px solid #eee; padding-right: 20px;}
+        .nav button {width: 100%; height: 45px; margin: 10px 0; background: #409eff; color: #fff; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; transition: 0.3s;}
+        .nav button:hover {background: #66b1ff;}
+        /* 中间内容区（表格布局+照片） */
+        .main {flex: 2; padding: 0 20px;}
+        .info-table {width: 100%; border-collapse: collapse; margin: 20px 0;}
+        .info-table td {border: 1px solid #ddd; padding: 10px; font-size: 16px;}
+        .avatar {width: 200px; height: 200px; object-fit: cover; border-radius: 10px; margin: 20px auto; display: block;}
+        /* 右侧文字链接区 */
+        .link {width: 200px; border-left: 1px solid #eee; padding-left: 20px;}
+        .link a {display: block; height: 45px; line-height: 45px; color: #409eff; text-decoration: none; font-size: 16px; border-bottom: 1px dotted #eee;}
+        .link a:hover {color: #66b1ff; text-decoration: underline;}
+        /* 页脚信息区（带Email链接） */
+        .footer {height: 80px; line-height: 80px; text-align: center; background: #f5f5f5; border-top: 1px solid #eee; font-size: 14px; color: #666;}
+        .footer a {color: #409eff; text-decoration: none;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部LOGO+横幅 -->
+        <div class="header">
+            <div class="logo">
+                <!-- 替换为你的LOGO图片，路径正确即可 -->
+                <img src="images/logo.png" alt="我的LOGO" style="height: 80px; margin-top: 10px;">
+            </div>
+            <div class="banner">欢迎来到我的个人网站</div>
+        </div>
+
+        <!-- 滚动字幕区 -->
+        <div class="marquee">
+            <marquee behavior="scroll" direction="left" scrollamount="5">
+                欢迎访问我的个人网站！这里记录我的学习生活与网络学习方法，欢迎交流！📚 学号：U202515265 班级：环科2503班
+            </marquee>
+        </div>
+
+        <!-- 内容区 -->
+        <div class="content">
+            <!-- 左侧导航按钮（至少5个） -->
+            <div class="nav">
+                <button onclick="window.location.href='index.html'">返回首页</button>
+                <button onclick="window.location.href='about.html'">关于我</button>
+                <button onclick="window.location.href='study.html'">学习方法</button>
+                <button onclick="window.location.href='#footer'">联系我</button>
+                <button onclick="window.open('https://www.baidu.com')">常用工具</button>
+            </div>
+
+            <!-- 中间内容区（表格+照片） -->
+            <div class="main">
+                <h2>个人简介</h2>
+                <table class="info-table">
+                    <tr>
+                        <td>姓名</td>
+                        <td>魏福龙</td>
+                        <td rowspan="4">
+                            <img src="images/avatar.jpg" alt="我的照片" class="avatar">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>班级</td>
+                        <td>环科2503班</td>
+                    </tr>
+                    <tr>
+                        <td>学号</td>
+                        <td>U202515265</td>
+                    </tr>
+                    <tr>
+                        <td>专业</td>
+                        <td>环境科学与工程</td>
+                    </tr>
+                </table>
+                <p style="margin-top: 20px; line-height: 1.8;">
+                    我是一名热爱学习的大学生，擅长网页制作、编程开发，平时喜欢研究网络学习方法，通过在线课程、开源项目提升自己的专业能力。
+                </p >
+            </div>
+
+            <!-- 右侧文字链接区 -->
+            <div class="link">
+                <h3>快速导航</h3>
+                <a href=" ">教育经历</a >
+                <a href="study.html#method">学习技巧</a >
+                <a href="study.html#resource">学习资源</a >
+                <a href="#footer">联系方式</a >
+                <a href="https://www.bilibili.com">学习平台</a >
+            </div>
+        </div>
+
+        <!-- 页脚信息区（带Email超链接） -->
+        <div class="footer" id="footer">
+            制作者信息：环科2503班 魏福龙 学号：U202515265 
+            联系方式：<a href="mailto:1798604652@qq.com">1798604652@qq.com</a >
+            © 2026 个人网站 版权所有
+        </div>
+    </div>
+</body>
+</html>
